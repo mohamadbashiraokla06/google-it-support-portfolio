@@ -1,0 +1,1 @@
+: اضغط بزر الفأرة الأيمن على setup-windows.bat واختر Run as administrator.التحقق: إذا كان البرنامج مثبتاً مسبقاً على جهازك، سيعرض winget رسالة Found an existing package already installed وينتقل بسلاسة للبرنامج التالي دون إتلاف إعداداتك.
